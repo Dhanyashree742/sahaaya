@@ -1,0 +1,21 @@
+activity_id,name,category,intensity,duration_min,suggested_time,setting,suitable_conditions,excluded_conditions,approval_required,guidance_source
+A001,Morning walk,exercise,low,20,morning,outdoor,general;diabetes;hypertension,none,no,WHO 2020
+A002,Evening walk,exercise,low,20,evening,outdoor,general;diabetes;hypertension,none,no,WHO 2020
+A003,Post-meal walk,exercise,low,10,afternoon,outdoor,diabetes;general,none,no,ADA Standards of Care
+A004,Chair yoga,exercise,low,15,morning,indoor,general;arthritis;hypertension,none,no,WHO 2020
+A005,Gentle stretching,exercise,low,10,morning,indoor,general;arthritis;diabetes,none,no,WHO 2020
+A006,Balance exercises,exercise,low,10,afternoon,indoor,general;arthritis,none,no,WHO 2020
+A007,Resistance band strengthening,exercise,moderate,15,afternoon,indoor,general;diabetes,heart_disease,yes,WHO 2020
+A008,Joint mobility exercises,exercise,low,10,morning,indoor,arthritis;general,none,no,Physiotherapy advice
+A009,Deep breathing,wellbeing,low,5,evening,indoor,hypertension;general,none,no,Standard wellbeing advice
+A010,Morning water reminder,hydration,low,1,morning,indoor,general,none,yes,Caregiver or doctor review
+A011,Afternoon water reminder,hydration,low,1,afternoon,indoor,general,none,yes,Caregiver or doctor review
+A012,Healthy breakfast,meal,low,20,morning,indoor,general,none,no,Standard nutrition advice
+A013,Low-sugar snack,meal,low,10,afternoon,indoor,diabetes;general,none,no,ADA Standards of Care
+A014,Low-salt lunch,meal,low,30,afternoon,indoor,hypertension;general,none,no,WHO salt guidance
+A015,Light dinner,meal,low,30,evening,indoor,general,none,no,Standard nutrition advice
+A016,Reading time,recreation,low,30,evening,indoor,general,none,no,Preference-based
+A017,Listening to music,recreation,low,20,afternoon,indoor,general,none,no,Preference-based
+A018,Light gardening,recreation,low,20,morning,outdoor,general;hypertension,arthritis,no,Preference-based
+A019,Call a family member,recreation,low,15,evening,indoor,general,none,no,Preference-based
+A020,Daily foot check,personal care,low,5,evening,indoor,diabetes,none,no,ADA Standards of Care
