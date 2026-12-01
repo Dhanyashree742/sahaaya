@@ -1,0 +1,253 @@
+text,intent,split
+"Sahaaya, show my medicines for today please",medicines_today,train
+please what pills should I take this morning now,medicines_today,train
+tell me my medicine list now,medicines_today,train
+"hey, show my medicines for today now",medicines_today,train
+"Sahaaya, what medicines do I take today please",medicines_today,train
+do I have any medicine to take now now,medicines_today,train
+"hey, do I have any medicine to take now please",medicines_today,train
+what medicines do I take today now,medicines_today,train
+"Sahaaya, what medicines do I take today",medicines_today,train
+tell me my medicine list please,medicines_today,train
+what medicines do I take today please,medicines_today,train
+which tablets are due today now,medicines_today,train
+do I have any medicine to take now,medicines_today,train
+please which tablets are due today,medicines_today,train
+please do I have any medicine to take now,medicines_today,train
+"Sahaaya, which medicine is next now",medicines_today,train
+please what medicines do I take today please,medicines_today,train
+"hey, which medicine is next please",medicines_today,train
+"hey, what medicines do I take today now",medicines_today,train
+please which tablets are due today now,medicines_today,train
+"Sahaaya, list my tablets for today now",medicines_today,train
+"hey, which tablets are due today please",medicines_today,train
+please show my medicines for today,medicines_today,train
+"hey, what pills should I take this morning",medicines_today,train
+please list my tablets for today,medicines_today,train
+"hey, which medicine is next",medicines_today,train
+please what pills should I take this morning please,medicines_today,train
+"hey, which tablets are due today",medicines_today,train
+"hey, what medicines do I take today please",medicines_today,train
+"hey, when is my next dose please",medicines_today,train
+"Sahaaya, what medicines are left today now",medicines_today,test
+"hey, remind me about my tablets now",medicines_today,test
+please remind me about my tablets please,medicines_today,test
+"Sahaaya, remind me about my tablets please",medicines_today,test
+"Sahaaya, how many medicines do I have today please",medicines_today,test
+please what medicines are left today,medicines_today,test
+remind me about my tablets please,medicines_today,test
+what medicines are left today now,medicines_today,test
+what medicines are left today,medicines_today,test
+how many medicines do I have today,medicines_today,test
+"Sahaaya, what medicines are left today please",medicines_today,test
+how many medicines do I have today please,medicines_today,test
+please what is the date of my next check-up please,next_appointment,train
+which doctor am I seeing next please,next_appointment,train
+please when do I see the doctor again now,next_appointment,train
+"Sahaaya, when do I see the doctor again now",next_appointment,train
+"hey, is there an appointment today please",next_appointment,train
+when do I see the doctor again,next_appointment,train
+"hey, is there an appointment today now",next_appointment,train
+"hey, show my upcoming appointments now",next_appointment,train
+"Sahaaya, when do I see the doctor again",next_appointment,train
+"hey, show my upcoming appointments please",next_appointment,train
+"Sahaaya, what is the date of my next check-up",next_appointment,train
+"Sahaaya, show my upcoming appointments please",next_appointment,train
+"hey, what time is my doctor appointment now",next_appointment,train
+please show my upcoming appointments,next_appointment,train
+"hey, what is the date of my next check-up",next_appointment,train
+"hey, when is my next appointment please",next_appointment,train
+please is there an appointment today,next_appointment,train
+"Sahaaya, tell me about my next doctor visit now",next_appointment,train
+what time is my doctor appointment now,next_appointment,train
+"hey, tell me about my next doctor visit now",next_appointment,train
+"hey, do I have a doctor visit coming up please",next_appointment,train
+"Sahaaya, what is the date of my next check-up now",next_appointment,train
+when is my next appointment now,next_appointment,train
+"hey, what time is my doctor appointment please",next_appointment,train
+"hey, when do I see the doctor again please",next_appointment,train
+what is the date of my next check-up now,next_appointment,train
+"hey, which doctor am I seeing next",next_appointment,train
+tell me about my next doctor visit please,next_appointment,train
+what is the date of my next check-up please,next_appointment,train
+please which doctor am I seeing next now,next_appointment,train
+which day is my doctor appointment,next_appointment,test
+"Sahaaya, which day is my doctor appointment now",next_appointment,test
+"Sahaaya, remind me about my appointment",next_appointment,test
+please which day is my doctor appointment now,next_appointment,test
+please remind me about my appointment now,next_appointment,test
+please do I have a hospital visit this week now,next_appointment,test
+do I have a hospital visit this week,next_appointment,test
+remind me about my appointment please,next_appointment,test
+please do I have a hospital visit this week please,next_appointment,test
+"hey, do I have a hospital visit this week please",next_appointment,test
+remind me about my appointment,next_appointment,test
+which day is my doctor appointment now,next_appointment,test
+"Sahaaya, what is on my list this evening",daily_routine,train
+which activities are pending,daily_routine,train
+"hey, show my walk and meal times now",daily_routine,train
+"hey, what is on my list this evening",daily_routine,train
+what have I completed today now,daily_routine,train
+what should I do this afternoon,daily_routine,train
+please what should I do this afternoon please,daily_routine,train
+what should I do this afternoon now,daily_routine,train
+"Sahaaya, show my daily schedule",daily_routine,train
+"Sahaaya, show my daily schedule now",daily_routine,train
+what is my routine for today please,daily_routine,train
+"hey, show my walk and meal times please",daily_routine,train
+"Sahaaya, what activities do I have today now",daily_routine,train
+"hey, what is my routine for today",daily_routine,train
+please tell me my plan for the day,daily_routine,train
+show my daily schedule please,daily_routine,train
+what is my routine for today,daily_routine,train
+what have I completed today,daily_routine,train
+show my walk and meal times please,daily_routine,train
+"Sahaaya, what should I do this afternoon please",daily_routine,train
+"hey, which activities are pending",daily_routine,train
+"Sahaaya, which activities are pending now",daily_routine,train
+"Sahaaya, tell me my plan for the day please",daily_routine,train
+"hey, tell me my plan for the day now",daily_routine,train
+what activities do I have today please,daily_routine,train
+"hey, what should I do this afternoon",daily_routine,train
+"Sahaaya, what activities do I have today please",daily_routine,train
+"hey, what activities do I have today please",daily_routine,train
+"hey, what have I completed today now",daily_routine,train
+please what activities do I have today please,daily_routine,train
+"hey, list my routine for this morning please",daily_routine,test
+what is next in my routine please,daily_routine,test
+"Sahaaya, what is next in my routine",daily_routine,test
+"Sahaaya, list my routine for this morning please",daily_routine,test
+please read out my schedule please,daily_routine,test
+please list my routine for this morning,daily_routine,test
+please read out my schedule,daily_routine,test
+please what is next in my routine,daily_routine,test
+please what is next in my routine now,daily_routine,test
+"hey, read out my schedule please",daily_routine,test
+"hey, what is next in my routine",daily_routine,test
+what is next in my routine now,daily_routine,test
+"Sahaaya, what do you suggest for today now",todays_suggestions,train
+"hey, what do you suggest for today now",todays_suggestions,train
+please what should I try today please,todays_suggestions,train
+please give me suggestions for today please,todays_suggestions,train
+any new suggestions for me now,todays_suggestions,train
+please do you have ideas for my day now,todays_suggestions,train
+please show today's suggested activities now,todays_suggestions,train
+"hey, give me suggestions for today now",todays_suggestions,train
+"Sahaaya, what do you suggest for today please",todays_suggestions,train
+what should I try today please,todays_suggestions,train
+please what should I try today now,todays_suggestions,train
+what should I try today,todays_suggestions,train
+"hey, what should I try today",todays_suggestions,train
+"Sahaaya, any new suggestions for me",todays_suggestions,train
+any new suggestions for me please,todays_suggestions,train
+"Sahaaya, show today's suggested activities now",todays_suggestions,train
+"Sahaaya, what activities are recommended for me now",todays_suggestions,train
+any new suggestions for me,todays_suggestions,train
+please any new suggestions for me,todays_suggestions,train
+"Sahaaya, what should I try today now",todays_suggestions,train
+please do you have ideas for my day please,todays_suggestions,train
+"hey, what do you recommend this morning please",todays_suggestions,train
+please what do you suggest for today,todays_suggestions,train
+"Sahaaya, what do you suggest for today",todays_suggestions,train
+please suggest something to do today now,todays_suggestions,train
+please show today's suggested activities,todays_suggestions,train
+please any new suggestions for me now,todays_suggestions,train
+please what activities are recommended for me now,todays_suggestions,train
+"hey, what should I try today now",todays_suggestions,train
+"Sahaaya, suggest something to do today please",todays_suggestions,train
+please what is suggested for this evening please,todays_suggestions,test
+which activity suits me today please,todays_suggestions,test
+what is suggested for this evening please,todays_suggestions,test
+recommend a light activity,todays_suggestions,test
+what is suggested for this evening now,todays_suggestions,test
+"hey, which activity suits me today",todays_suggestions,test
+recommend a light activity please,todays_suggestions,test
+please what is suggested for this evening,todays_suggestions,test
+"Sahaaya, what is suggested for this evening now",todays_suggestions,test
+"hey, which activity suits me today now",todays_suggestions,test
+which activity suits me today now,todays_suggestions,test
+"hey, what is suggested for this evening please",todays_suggestions,test
+"hey, read out my last readings please",latest_reading,train
+please what is my latest sugar level,latest_reading,train
+how was my blood pressure this week please,latest_reading,train
+"hey, what was my last blood pressure please",latest_reading,train
+please what is my recent pulse now,latest_reading,train
+what is my latest sugar level please,latest_reading,train
+"Sahaaya, read out my last readings now",latest_reading,train
+please what is my recent pulse please,latest_reading,train
+"hey, read out my last readings now",latest_reading,train
+"hey, what was my last blood pressure",latest_reading,train
+"Sahaaya, what was my last blood pressure please",latest_reading,train
+"hey, what is my latest sugar level please",latest_reading,train
+"Sahaaya, tell me my last weight now",latest_reading,train
+what is my latest sugar level,latest_reading,train
+"Sahaaya, what is my latest sugar level now",latest_reading,train
+tell me my last weight,latest_reading,train
+please tell me my last weight please,latest_reading,train
+"Sahaaya, what were my readings today",latest_reading,train
+"hey, show my health readings please",latest_reading,train
+please how was my blood pressure this week please,latest_reading,train
+what were my readings today,latest_reading,train
+"Sahaaya, read out my last readings please",latest_reading,train
+read out my last readings now,latest_reading,train
+please what were my readings today,latest_reading,train
+"Sahaaya, what were my readings today now",latest_reading,train
+please how was my blood pressure this week,latest_reading,train
+"Sahaaya, how was my blood pressure this week please",latest_reading,train
+please what was my last blood pressure now,latest_reading,train
+what were my readings today please,latest_reading,train
+"hey, what is my recent pulse please",latest_reading,train
+show my recent measurements,latest_reading,test
+please what is my heart rate reading,latest_reading,test
+please what is my heart rate reading now,latest_reading,test
+"Sahaaya, did I record my sugar today now",latest_reading,test
+please did I record my sugar today now,latest_reading,test
+what is my heart rate reading now,latest_reading,test
+show my recent measurements now,latest_reading,test
+"hey, show my recent measurements please",latest_reading,test
+please what is my heart rate reading please,latest_reading,test
+did I record my sugar today,latest_reading,test
+"Sahaaya, what is my heart rate reading please",latest_reading,test
+"hey, what is my heart rate reading please",latest_reading,test
+help please,emergency_help,train
+please I have fallen and need help please,emergency_help,train
+please emergency now,emergency_help,train
+"Sahaaya, I need an ambulance now",emergency_help,train
+please I need help now,emergency_help,train
+I need an ambulance please,emergency_help,train
+"hey, help now",emergency_help,train
+please I am not feeling well please help,emergency_help,train
+"hey, I am not feeling well please help",emergency_help,train
+"hey, somebody help me now",emergency_help,train
+"Sahaaya, somebody help me please",emergency_help,train
+please I am not feeling well please help now,emergency_help,train
+I am not feeling well please help now,emergency_help,train
+I need help,emergency_help,train
+I need an ambulance,emergency_help,train
+"hey, send help to my family now",emergency_help,train
+"hey, somebody help me",emergency_help,train
+"hey, somebody help me please",emergency_help,train
+"hey, I am not feeling well please help now",emergency_help,train
+"hey, call for help please",emergency_help,train
+"Sahaaya, help please",emergency_help,train
+"Sahaaya, somebody help me now",emergency_help,train
+please I need help please,emergency_help,train
+"Sahaaya, I am not feeling well please help now",emergency_help,train
+please emergency,emergency_help,train
+"Sahaaya, call for help now",emergency_help,train
+"Sahaaya, send help to my family please",emergency_help,train
+please I need an ambulance now,emergency_help,train
+"hey, I need help",emergency_help,train
+I am not feeling well please help,emergency_help,train
+"Sahaaya, I am in pain and need help",emergency_help,test
+please call my caregiver please,emergency_help,test
+please I am in pain and need help please,emergency_help,test
+please call my caregiver,emergency_help,test
+I am in pain and need help now,emergency_help,test
+alert my family now,emergency_help,test
+"hey, alert my family now",emergency_help,test
+please alert my family now,emergency_help,test
+please please call my caregiver please,emergency_help,test
+please I am in pain and need help now,emergency_help,test
+alert my family now please,emergency_help,test
+please I am in pain and need help,emergency_help,test

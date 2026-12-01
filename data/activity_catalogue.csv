@@ -19,3 +19,33 @@ A017,Listening to music,recreation,low,20,afternoon,indoor,general,none,no,Prefe
 A018,Light gardening,recreation,low,20,morning,outdoor,general;hypertension,arthritis,no,Preference-based
 A019,Call a family member,recreation,low,15,evening,indoor,general,none,no,Preference-based
 A020,Daily foot check,personal care,low,5,evening,indoor,diabetes,none,no,ADA Standards of Care
+A021,Seated leg raises,exercise,low,10,morning,indoor,general;arthritis;hypertension,none,no,WHO 2020
+A022,Heel and toe raises,exercise,low,5,afternoon,indoor,general;diabetes;arthritis,none,no,WHO 2020
+A023,Sit-to-stand practice,exercise,low,10,morning,indoor,general;diabetes,heart_disease,yes,WHO 2020
+A024,Tai chi basics,exercise,low,20,morning,outdoor,general;hypertension;arthritis,none,no,WHO 2020
+A025,Short garden stroll,exercise,low,15,evening,outdoor,general;hypertension;diabetes,none,no,WHO 2020
+A026,Wall push-ups,exercise,moderate,10,afternoon,indoor,general,heart_disease;hypertension,yes,WHO 2020
+A027,Arm circles and shoulder rolls,exercise,low,5,morning,indoor,general;arthritis,none,no,Physiotherapy advice
+A028,Neck and shoulder relaxation,personal care,low,5,evening,indoor,general;arthritis;hypertension,none,no,Physiotherapy advice
+A029,Hand and finger exercises,exercise,low,5,morning,indoor,arthritis;general,none,no,Physiotherapy advice
+A030,Gentle ankle circles,exercise,low,5,afternoon,indoor,general;diabetes;arthritis,none,no,Physiotherapy advice
+A031,Warm bath or shower routine,personal care,low,15,evening,indoor,general,none,no,Standard wellbeing advice
+A032,Brushing and oral care,personal care,low,5,morning,indoor,general,none,no,Standard wellbeing advice
+A033,Skin moisturising,personal care,low,5,evening,indoor,general;diabetes,none,no,Standard wellbeing advice
+A034,Blood pressure check reminder,personal care,low,5,morning,indoor,hypertension,none,no,Caregiver or doctor guidance
+A035,Blood sugar check reminder,personal care,low,5,morning,indoor,diabetes,none,no,ADA Standards of Care
+A036,Roasted chana snack,meal,low,10,afternoon,indoor,general;diabetes;hypertension,none,no,Standard nutrition advice
+A037,Evening herbal tea (caffeine-free),meal,low,10,evening,indoor,general,none,no,Standard nutrition advice
+A038,Low-salt vegetable soup,meal,low,20,afternoon,indoor,general;hypertension;diabetes,none,no,Standard nutrition advice
+A039,Oats or millet breakfast,meal,low,20,morning,indoor,general;diabetes,none,no,ADA Standards of Care
+A040,Craft or hobby time,recreation,low,30,afternoon,indoor,general,none,no,Preference-based
+A041,Watering plants,recreation,low,10,morning,outdoor,general,arthritis,no,Preference-based
+A042,Sitting in sunlight,wellbeing,low,15,morning,outdoor,general,none,no,Standard wellbeing advice
+A043,Video call with a friend,recreation,low,20,afternoon,indoor,general,none,no,Preference-based
+A044,Listening to devotional or favourite songs,recreation,low,20,evening,indoor,general,none,no,Preference-based
+A045,Sorting old photographs,recreation,low,30,afternoon,indoor,general,none,no,Preference-based
+A046,Short rest or nap,wellbeing,low,30,afternoon,indoor,general,none,no,Standard wellbeing advice
+A047,Bedtime wind-down routine,wellbeing,low,15,evening,indoor,general;hypertension,none,no,Standard wellbeing advice
+A048,Medicine organiser check,personal care,low,5,evening,indoor,general,none,no,Caregiver guidance
+A049,Brisk walk with caregiver,exercise,moderate,25,morning,outdoor,general;diabetes,heart_disease;arthritis,yes,WHO 2020
+A050,Evening prayer or quiet time,wellbeing,low,15,evening,indoor,general,none,no,Preference-based

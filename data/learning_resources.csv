@@ -1,0 +1,51 @@
+resource_id,title,category,level,type,duration_min
+L001,Kitchen safety basics,cooking,beginner,guide,10
+L002,Preparing a simple vegetable curry,cooking,beginner,video,20
+L003,Making soft idli and dosa batter,cooking,beginner,video,25
+L004,Low-salt cooking tips,cooking,beginner,guide,10
+L005,Meal planning for the week,cooking,intermediate,guide,15
+L006,Healthy snacks without added sugar,cooking,intermediate,video,20
+L007,Cooking with millets,cooking,intermediate,video,25
+L008,Preparing traditional sweets with less sugar,cooking,advanced,video,40
+L009,Batch cooking and safe food storage,cooking,advanced,guide,20
+L010,Reading food labels,cooking,advanced,guide,15
+L011,Starting a small balcony garden,gardening,beginner,guide,15
+L012,Growing herbs in pots,gardening,beginner,video,15
+L013,Watering and sunlight basics,gardening,beginner,guide,10
+L014,Growing leafy greens in containers,gardening,beginner,video,20
+L015,Growing tomatoes and chillies at home,gardening,intermediate,video,25
+L016,Making compost from kitchen waste,gardening,intermediate,video,20
+L017,Natural pest control,gardening,intermediate,guide,15
+L018,Seasonal planting calendar,gardening,advanced,guide,15
+L019,Building a vertical garden,gardening,advanced,video,35
+L020,Seed saving and propagation,gardening,advanced,guide,20
+L021,Paper folding basics,handicrafts,beginner,video,15
+L022,Simple crochet stitches,handicrafts,beginner,video,25
+L023,Making paper bags,handicrafts,beginner,video,15
+L024,Hand embroidery basics,handicrafts,beginner,video,30
+L025,Knitting a scarf,handicrafts,intermediate,video,40
+L026,Making fabric flowers,handicrafts,intermediate,video,25
+L027,Painting on cloth,handicrafts,intermediate,video,35
+L028,Basket weaving with natural fibres,handicrafts,advanced,video,45
+L029,Quilting a small cushion cover,handicrafts,advanced,guide,50
+L030,Macrame wall hanging,handicrafts,advanced,video,40
+L031,Using a smartphone: calls and messages,digital_literacy,beginner,guide,15
+L032,Making video calls with family,digital_literacy,beginner,video,10
+L033,Using WhatsApp safely,digital_literacy,beginner,guide,15
+L034,Sending and reading email,digital_literacy,beginner,video,20
+L035,Online banking and UPI safely,digital_literacy,intermediate,guide,25
+L036,Booking doctor appointments online,digital_literacy,intermediate,video,15
+L037,Spotting scam messages and calls,digital_literacy,intermediate,guide,15
+L038,Passwords and two-step verification,digital_literacy,advanced,guide,20
+L039,Using maps and ride-hailing apps,digital_literacy,advanced,video,20
+L040,Backing up photos and contacts,digital_literacy,advanced,guide,15
+L041,Starting a daily reading habit,music_and_reading,beginner,guide,10
+L042,Simple songs to sing along,music_and_reading,beginner,video,15
+L043,Writing your life memories,music_and_reading,beginner,guide,20
+L044,Listening to music for relaxation,music_and_reading,beginner,video,15
+L045,Learning basic harmonium notes,music_and_reading,intermediate,video,30
+L046,Keeping a reading journal,music_and_reading,intermediate,guide,15
+L047,Learning a simple keyboard song,music_and_reading,intermediate,video,30
+L048,Starting a family story archive,music_and_reading,advanced,guide,25
+L049,Reading basic music notation,music_and_reading,advanced,guide,30
+L050,Recording a short audio memoir,music_and_reading,advanced,guide,25
