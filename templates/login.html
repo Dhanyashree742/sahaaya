@@ -1,0 +1,119 @@
+
+{% extends "base.html" %}
+
+{% block title %}Login - SAHAAYA{% endblock %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+
+        <div class="card shadow-sm">
+            <div class="card-body p-4">
+
+                <h2 class="text-center text-success mb-2">
+                    Welcome Back
+                </h2>
+
+                <p class="text-center text-muted mb-4">
+                    Login to your SAHAAYA account.
+                </p>
+
+                <form method="POST"
+                      action="{{ url_for('main.login') }}">
+
+                    <!-- CSRF Protection -->
+                    <input type="hidden"
+                           name="csrf_token"
+                           value="{{ csrf_token() }}">
+
+                    <!-- Email Address -->
+                    <div class="mb-3">
+                        <label class="form-label">
+                            Email Address
+                        </label>
+
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               class="form-control"
+                               placeholder="Enter your email"
+                               maxlength="150"
+                               autocomplete="username"
+                               required>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="mb-3">
+                        <label class="form-label">
+                            Password
+                        </label>
+
+                        <div class="input-group">
+
+                            <input type="password"
+                                   id="password"
+                                   name="password"
+                                   class="form-control"
+                                   placeholder="Enter your password"
+                                   autocomplete="current-password"
+                                   required>
+
+                            <button class="btn btn-outline-secondary"
+                                    type="button"
+                                    onclick="togglePassword()"
+                                    aria-label="Show or hide password">
+
+                                <span id="passwordEye">&#128065;</span>
+
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <!-- Login Button -->
+                    <button type="submit"
+                            class="btn btn-success w-100 mt-2">
+                        Login
+                    </button>
+
+                </form>
+
+                <!-- Registration Link -->
+                <p class="text-center mt-3 mb-0">
+                    Don't have an account?
+                    <a href="{{ url_for('main.register') }}">
+                        Register here
+                    </a>
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Show / Hide Password -->
+<script>
+
+    function togglePassword() {
+
+        const password = document.getElementById("password");
+        const icon = document.getElementById("passwordEye");
+
+        if (password.type === "password") {
+
+            password.type = "text";
+            icon.innerHTML = "&#128064;";
+
+        } else {
+
+            password.type = "password";
+            icon.innerHTML = "&#128065;";
+
+        }
+    }
+
+</script>
+
+{% endblock %}

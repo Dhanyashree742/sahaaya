@@ -1,0 +1,142 @@
+
+{% extends "base.html" %}
+
+{% block title %}Dashboard - SAHAAYA{% endblock %}
+
+{% block content %}
+
+<div class="container py-3">
+
+    <!-- Welcome Section -->
+    <div class="p-4 mb-4 bg-light rounded-3 shadow-sm">
+        <h2 class="text-success mb-2">Welcome, {{ name }}!</h2>
+        <p class="text-muted mb-0">
+            Welcome to SAHAAYA – Your Personalised Elderly Care Support System.
+        </p>
+    </div>
+
+    <!-- Account Information -->
+    <h4 class="mb-3">Account Overview</h4>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-6 mb-2">
+                    <span class="text-muted">Full Name</span>
+                    <h6>{{ name }}</h6>
+                </div>
+
+                <div class="col-md-6 mb-2">
+                    <span class="text-muted">Account Role</span>
+                    <h6>{{ role|capitalize }}</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <h4 class="mb-3">SAHAAYA Services</h4>
+
+    <div class="row g-4">
+
+       <!-- Healthcare -->
+<div class="col-md-6 col-lg-4">
+    <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+            <h5 class="text-success">Healthcare Management</h5>
+            <p class="text-muted">
+                Store and manage health profiles, medical history,
+                allergies and medication details.
+            </p>
+            <a href="{{ url_for('main.healthcare') }}"
+               class="btn btn-outline-success btn-sm">
+                Manage Health Profile
+            </a>
+        </div>
+    </div>
+</div>
+
+        <!-- Daily Activities -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="text-success">Daily Activities</h5>
+                    <p class="text-muted">
+                        Organise daily routines, view scheduled activities
+                        and track activity completion.
+                    </p>
+                    <span class="badge bg-secondary">Coming soon</span>
+                </div>
+            </div>
+        </div>
+
+       <!-- AI Activity Prediction -->
+<div class="col-md-6 col-lg-4">
+    <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+            <h5 class="text-success">AI Activity Prediction</h5>
+            <p class="text-muted">
+                Uses machine learning to estimate daily activity
+                completion and support personalised elderly care.
+            </p>
+            <span class="badge bg-secondary">Coming Soon</span>
+        </div>
+    </div>
+</div>
+
+        <!-- Emergency Support -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="text-danger">Emergency Support</h5>
+                    <p class="text-muted">
+                        Access emergency assistance and notify
+                        designated contacts when help is needed.
+                    </p>
+                    <span class="badge bg-secondary">Coming soon</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Caregiver Coordination -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="text-success">Caregiver Coordination</h5>
+                    <p class="text-muted">
+                        Support communication and coordination
+                        between elderly users, family members
+                        and caregivers.
+                    </p>
+                    <span class="badge bg-secondary">Coming soon</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Learning and Wellbeing -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card h-100 shadow-sm border-0">
+                <div class="card-body">
+                    <h5 class="text-success">Learning and Wellbeing</h5>
+                    <p class="text-muted">
+                        Explore learning resources and activities
+                        that support engagement and wellbeing.
+                    </p>
+                    <span class="badge bg-secondary">Coming soon</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer Note -->
+    <div class="text-center mt-5 mb-3">
+        <p class="text-muted small">
+            SAHAAYA aims to make elderly care more organised,
+            accessible and supportive.
+        </p>
+    </div>
+
+</div>
+
+{% endblock %}

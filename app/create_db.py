@@ -6,6 +6,7 @@ Safety:
 - Never deletes an existing database.
 - Creates the database only if it does not exist.
 - Loads CSV files into a newly created database.
+- Initializes the account ID sequence after CSV loading.
 """
 
 import sys
@@ -15,7 +16,7 @@ import pandas as pd
 from sqlalchemy import create_engine, text
 
 # Project paths
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parent.parent
 APP = ROOT / "app"
 DATA = ROOT / "data"
 SYN = DATA / "synthetic"
@@ -258,6 +259,43 @@ def load_csv_data(engine):
     return loaded_tables, total_records
 
 
+def initialize_account_id_sequence(engine):
+    """
+    Initialize the next account ID after loading synthetic data.
+    """
+
+    print("\nInitializing account ID sequence...")
+
+    with engine.begin() as connection:
+
+        # Find the highest existing account ID
+        highest_id = connection.execute(
+            text("""
+                SELECT COALESCE(MAX(user_id), 0)
+                FROM accounts
+            """)
+        ).scalar()
+
+        next_id = highest_id + 1
+
+        # Initialize or safely update the counter
+        connection.execute(
+            text("""
+                INSERT INTO id_sequences
+                    (sequence_name, next_value)
+                VALUES
+                    ('account_user_id', :next_id)
+                ON DUPLICATE KEY UPDATE
+                    next_value = GREATEST(next_value, :next_id)
+            """),
+            {"next_id": next_id}
+        )
+
+    print(f"Next account ID: {next_id}")
+
+    return next_id
+
+
 def validate_foreign_keys(engine):
     """Count foreign-key relationships defined in the database."""
 
@@ -306,7 +344,7 @@ def main():
         print("\nDatabase creation cancelled.")
         return
 
-    # Create database only if it does not exist
+    # Create database only if it does not already exist
     created = create_database()
 
     if not created:
@@ -327,6 +365,9 @@ def main():
         # Load CSV data
         loaded_tables, total_records = load_csv_data(engine)
 
+        # Initialize account ID sequence
+        next_account_id = initialize_account_id_sequence(engine)
+
         # Validate foreign keys
         fk_count = validate_foreign_keys(engine)
 
@@ -339,6 +380,7 @@ def main():
         print(f"Tables loaded: {loaded_tables}")
         print(f"Total records inserted: {total_records:,}")
         print(f"Foreign-key relationships: {fk_count}")
+        print(f"Next account ID: {next_account_id}")
 
         print("\nDatabase setup completed successfully.")
 

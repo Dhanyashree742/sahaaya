@@ -1,0 +1,106 @@
+
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard - SAHAAYA{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h2 class="text-success mb-2">Administrator Dashboard</h2>
+
+    <p class="text-muted mb-4">
+        Review and manage new user registrations.
+    </p>
+
+    <div class="card shadow-sm">
+
+        <div class="card-body">
+
+            <h5 class="mb-3">Pending Registrations</h5>
+
+            {% if pending_users %}
+
+            <div class="table-responsive">
+
+                <table class="table table-bordered table-hover align-middle">
+
+                    <thead class="table-success">
+                        <tr>
+                            <th>User ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Phone</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        {% for user in pending_users %}
+
+                        <tr>
+                            <td>{{ user.user_id }}</td>
+                            <td>{{ user.name }}</td>
+                            <td>{{ user.email }}</td>
+                            <td>{{ user.role|capitalize }}</td>
+                            <td>{{ user.phone or '-' }}</td>
+
+                            <td>
+                                <div class="d-flex gap-2">
+
+                                    <form method="POST"
+                                          action="{{ url_for('main.approve_registration', user_id=user.user_id) }}">
+
+                                        <input type="hidden"
+                                               name="csrf_token"
+                                               value="{{ csrf_token() }}">
+
+                                        <button type="submit"
+                                                class="btn btn-success btn-sm">
+                                            Approve
+                                        </button>
+
+                                    </form>
+
+                                    <form method="POST"
+                                          action="{{ url_for('main.reject_registration', user_id=user.user_id) }}">
+
+                                        <input type="hidden"
+                                               name="csrf_token"
+                                               value="{{ csrf_token() }}">
+
+                                        <button type="submit"
+                                                class="btn btn-danger btn-sm">
+                                            Reject
+                                        </button>
+
+                                    </form>
+
+                                </div>
+                            </td>
+                        </tr>
+
+                        {% endfor %}
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            {% else %}
+
+                <div class="alert alert-info mb-0">
+                    No pending registrations at the moment.
+                </div>
+
+            {% endif %}
+
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

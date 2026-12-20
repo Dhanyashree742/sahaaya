@@ -6,9 +6,11 @@ CREATE TABLE accounts (
     user_id      INT PRIMARY KEY,
     name         VARCHAR(100) NOT NULL,
     email        VARCHAR(150),
+    password_hash VARCHAR(255) DEFAULT NULL,
     role         VARCHAR(20) NOT NULL,          -- elderly / family / caregiver / admin
     phone        VARCHAR(30),
-    is_approved  TINYINT(1)
+    is_approved  TINYINT(1),
+    CONSTRAINT uq_accounts_email UNIQUE (email)
 ) ENGINE=InnoDB;
 
 CREATE TABLE users (                            -- elderly users only
@@ -198,3 +200,8 @@ CREATE INDEX idx_dose_user_time   ON dose_logs(user_id, scheduled_at);
 CREATE INDEX idx_meas_user_metric ON measurements(user_id, metric, measured_at);
 CREATE INDEX idx_care_elder       ON care_links(elder_id);
 CREATE INDEX idx_consent_elder    ON consents(elder_id, grantee_id);
+
+CREATE TABLE id_sequences (
+    sequence_name VARCHAR(50) PRIMARY KEY,
+    next_value INT NOT NULL
+) ENGINE=InnoDB;

@@ -1,0 +1,221 @@
+
+{% extends "base.html" %}
+
+{% block title %}Register - SAHAAYA{% endblock %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+    <div class="col-md-7 col-lg-6">
+
+        <div class="card shadow-sm">
+            <div class="card-body p-4">
+
+                <h2 class="text-center text-success mb-2">
+                    Create Your Account
+                </h2>
+
+                <p class="text-center text-muted mb-4">
+                    Join SAHAAYA for personalised elderly care support.
+                </p>
+
+                <form method="POST"
+                      action="{{ url_for('main.register') }}">
+
+                    <input type="hidden" name="csrf_token"
+                           value="{{ csrf_token() }}">
+
+                    <!-- Full Name -->
+                    <div class="mb-3">
+                        <label class="form-label">Full Name</label>
+
+                        <input type="text"
+                               name="name"
+                               class="form-control"
+                               placeholder="Enter your full name"
+                               minlength="2"
+                               maxlength="100"
+                               autocomplete="name"
+                               required>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label class="form-label">Email Address</label>
+
+                        <input type="email"
+                               name="email"
+                               class="form-control"
+                               placeholder="Enter your email"
+                               maxlength="150"
+                               autocomplete="email"
+                               required>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="mb-3">
+                        <label class="form-label">Phone Number</label>
+
+                        <input type="tel"
+                               name="phone"
+                               class="form-control"
+                               placeholder="Enter your phone number"
+                               maxlength="30"
+                               autocomplete="tel">
+                    </div>
+
+                    <!-- Password -->
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+
+                        <div class="input-group">
+                            <input type="password"
+                                   id="password"
+                                   name="password"
+                                   class="form-control"
+                                   placeholder="Create a strong password"
+                                   minlength="8"
+                                   pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}"
+                                   title="Password must contain at least 8 characters, one uppercase letter, one lowercase letter, one number and one special character."
+                                   autocomplete="new-password"
+                                   required>
+
+                            <button class="btn btn-outline-secondary"
+                                    type="button"
+                                    onclick="togglePassword('password', 'passwordEye')"
+                                    aria-label="Show or hide password">
+                                <span id="passwordEye">&#128065;</span>
+                            </button>
+                        </div>
+
+                        <div class="form-text">
+                            Password must contain:
+                            <ul class="mb-0">
+                                <li>At least 8 characters</li>
+                                <li>One uppercase letter (A-Z)</li>
+                                <li>One lowercase letter (a-z)</li>
+                                <li>One number (0-9)</li>
+                                <li>One special character (@, #, $, etc.)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <div class="mb-3">
+                        <label class="form-label">Confirm Password</label>
+
+                        <div class="input-group">
+                            <input type="password"
+                                   id="confirm_password"
+                                   name="confirm_password"
+                                   class="form-control"
+                                   placeholder="Re-enter your password"
+                                   minlength="8"
+                                   autocomplete="new-password"
+                                   required>
+
+                            <button class="btn btn-outline-secondary"
+                                    type="button"
+                                    onclick="togglePassword('confirm_password', 'confirmPasswordEye')"
+                                    aria-label="Show or hide confirm password">
+                                <span id="confirmPasswordEye">&#128065;</span>
+                            </button>
+                        </div>
+
+                        <div id="passwordMessage" class="form-text"></div>
+                    </div>
+
+                    <!-- Role -->
+                    <div class="mb-3">
+                        <label class="form-label">Register As</label>
+
+                        <select name="role"
+                                class="form-select"
+                                required>
+
+                            <option value="">Select your role</option>
+                            <option value="elderly">Elderly User</option>
+                            <option value="family">Family Member</option>
+                            <option value="caregiver">Caregiver</option>
+
+                        </select>
+                    </div>
+
+                    <!-- Register Button -->
+                    <button type="submit"
+                            class="btn btn-success w-100 mt-2">
+                        Register
+                    </button>
+
+                </form>
+
+                <p class="text-center mt-3 mb-0">
+                    Already have an account?
+                    <a href="{{ url_for('main.login') }}">Login here</a>
+                </p>
+
+                <p class="small text-muted text-center mt-3 mb-0">
+                    Your account requires administrator approval
+                    before login.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+
+    // Show or hide password
+    function togglePassword(inputId, iconId) {
+
+        const input = document.getElementById(inputId);
+        const icon = document.getElementById(iconId);
+
+        if (input.type === "password") {
+            input.type = "text";
+            icon.innerHTML = "&#128064;";
+        } else {
+            input.type = "password";
+            icon.innerHTML = "&#128065;";
+        }
+    }
+
+    // Confirm password validation
+    const password = document.getElementById("password");
+    const confirmPassword = document.getElementById("confirm_password");
+    const passwordMessage = document.getElementById("passwordMessage");
+
+    function checkPasswordMatch() {
+
+        if (!confirmPassword.value) {
+            passwordMessage.textContent = "";
+            confirmPassword.setCustomValidity("");
+            return;
+        }
+
+        if (password.value !== confirmPassword.value) {
+
+            passwordMessage.textContent = "Passwords do not match.";
+            passwordMessage.className = "form-text text-danger";
+
+            confirmPassword.setCustomValidity(
+                "Passwords do not match."
+            );
+
+        } else {
+
+            passwordMessage.textContent = "Passwords match.";
+            passwordMessage.className = "form-text text-success";
+
+            confirmPassword.setCustomValidity("");
+        }
+    }
+
+    password.addEventListener("input", checkPasswordMatch);
+    confirmPassword.addEventListener("input", checkPasswordMatch);
+
+</script>
+
+{% endblock %}

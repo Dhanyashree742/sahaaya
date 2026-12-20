@@ -1,0 +1,26 @@
+
+body {
+    background-color: #f7faf8;
+    min-height: 100vh;
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.btn {
+    border-radius: 6px;
+}
+
+footer {
+    background-color: #ffffff;
+}
