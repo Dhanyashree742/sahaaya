@@ -1,0 +1,5 @@
+{
+    "selected_threshold": 0.35,
+    "selection_metric": "validation_f1",
+    "validation_f1": 0.7305223659524045
+}

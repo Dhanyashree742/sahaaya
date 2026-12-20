@@ -1,0 +1,3 @@
+model,groups,top1_completion_rate,top3_completion_rate
+Logistic Regression,3000,0.8026666666666666,0.6582222222222223
+Random Forest,3000,0.8053333333333333,0.6583333333333333

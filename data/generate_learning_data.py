@@ -37,7 +37,7 @@ for u in users.itertuples():
         p = float(np.clip(p * pf, 0.01, 0.90))
         if rng.random() < p:
             status = "completed" if rng.random() < 0.6 else "started"
-            when = START + pd.Timedelta(days=int(rng.integers(0, 120)))
+            when = START + pd.Timedelta(days=int(rng.integers(0, 180)))
             rows.append((u.user_id, r.resource_id, status, when.date()))
 
 progress = pd.DataFrame(rows, columns=["user_id", "resource_id", "status", "updated_on"])

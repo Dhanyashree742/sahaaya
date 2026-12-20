@@ -1,0 +1,8 @@
+{
+  "Logistic Regression": {
+    "C": 10
+  },
+  "Random Forest": {
+    "min_samples_leaf": 20
+  }
+}

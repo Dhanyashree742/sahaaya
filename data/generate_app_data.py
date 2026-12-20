@@ -4,7 +4,7 @@ from pathlib import Path
 
 SEED = 46
 START = pd.Timestamp("2026-05-01")
-N_DAYS = 120
+N_DAYS = 180
 END = START + pd.Timedelta(days=N_DAYS)
 rng = np.random.default_rng(SEED)
 syn = Path("data/synthetic")

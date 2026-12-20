@@ -4,7 +4,7 @@ from pathlib import Path
 
 SEED = 43
 START = pd.Timestamp("2026-05-01")   # same window as the activity logs
-N_DAYS = 120
+N_DAYS = 180
 
 rng = np.random.default_rng(SEED)
 syn = Path("data/synthetic")

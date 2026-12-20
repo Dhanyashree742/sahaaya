@@ -4,7 +4,7 @@ from pathlib import Path
 
 SEED = 42            # fixed seed = same data every run
 N_USERS = 50
-N_DAYS = 120         # about 4 months
+N_DAYS = 180         # about 6 months
 START = pd.Timestamp("2026-05-01")
 SLOTS = ["morning", "afternoon", "evening"]
 CONDITIONS = ["diabetes", "hypertension", "arthritis", "heart_disease"]
