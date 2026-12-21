@@ -24,7 +24,7 @@ from app.admin import (
     approve_user,
     reject_user
 )
-
+import traceback
 
 main = Blueprint("main", __name__)
 
@@ -164,10 +164,12 @@ def login():
             flash(result["message"], "danger")
 
         except Exception:
-            flash(
-                "Unable to process login. Please try again.",
-                "danger"
-            )
+          traceback.print_exc()
+
+          flash(
+              "Unable to process login. Please try again.",
+              "danger"
+         )
 
     return render_template("login.html")
 
